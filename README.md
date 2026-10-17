@@ -1,4 +1,8 @@
-# Text Reverser Component
+# Növbəti — Tapşırıq planlayıcısı
 
-Bu layihə mətnləri tərsinə çevirən bir React tətbiqidir.
-"# ToDoList-" 
+React + Redux + Vite. Prioritet, son tarix, axtarış, filtr, sıralama, redaktə (iki dəfə klik), geri qaytarma, tünd/açıq rejim, localStorage-da saxlama.
+
+```bash
+npm install
+npm run dev
+```
